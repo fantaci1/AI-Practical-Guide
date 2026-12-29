@@ -15,7 +15,6 @@ I share practical AI tutorials, account setup guides, subscription payment metho
 | Account Security | [Google Account Backup Codes: How to Sign In to Gmail After Losing Your Phone](./guides/google-backup-codes.md) | Chinese |
 
 ---
----
 
 <a id="network-guide"></a>
 
@@ -45,7 +44,7 @@ This configuration provides a consistent exit IP. Actual connection speed and re
 - Windows / macOS: [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev)
 - Windows: [v2rayN](https://github.com/2dust/v2rayN)
 - iOS: Shadowrocket
-- Browser environment: RoxyBrowser
+- Browser environment: [RoxyBrowser](https://roxybrowser.cn/invite/8888888)
 
 #### Network Exit
 
@@ -57,10 +56,10 @@ Consider the following factors when selecting a proxy:
 - ISP and geographic location
 - IP reputation
 
-Recommended resource:
+Recommended resources:
 
-- [Rola IP Residential Proxy](https://rola-ip.co/?code=622665GA)
-- Referral code: `622665GA`
+- [Rola IP Residential Proxy](https://rola-ip.co/?code=622665GA) — Referral code: `622665GA`
+- [SOCKS5.IO Free Proxy Trial](https://socks5.io/?code=0322EP8A) — Referral code: `0322EP8A`
 
 I recommend testing connection quality and compatibility before committing to a long-term plan.
 
@@ -156,18 +155,67 @@ Currently available in Chinese.
 
 ## Useful Resources
 
-| Resource | Website |
-| --- | --- |
-| ChatGPT | [chatgpt.com](https://chatgpt.com/) |
-| Gemini | [gemini.google.com](https://gemini.google.com/) |
-| Claude | [claude.ai](https://claude.ai/) |
-| Apple US Gift Card | [Official Purchase Page](https://www.apple.com/shop/buy-giftcard/giftcard) |
-| Google Play | [play.google.com](https://play.google.com/) |
-| Rola IP | [Residential Proxy Service](https://rola-ip.co/?code=622665GA) |
+### AI Tools
 
-Rola IP referral code: `622665GA`
+| Resource | Primary Use | Official Website |
+| --- | --- | --- |
+| ChatGPT | AI conversations, content creation, and coding assistance | [Visit Website](https://chatgpt.com/) |
+| Gemini | AI conversations, multimodal capabilities, and Google ecosystem integration | [Visit Website](https://gemini.google.com/) |
+| Claude | Long-context processing, coding assistance, and document analysis | [Visit Website](https://claude.ai/) |
 
-The Rola IP link is an affiliate link.
+### Subscriptions & Payments
+
+| Resource | Primary Use | Official Website |
+| --- | --- | --- |
+| Apple US Gift Card | Apple Account balance and AI subscriptions on iOS | [Official Purchase Page](https://www.apple.com/shop/buy-giftcard/giftcard) |
+| Google Play | Android app downloads and subscription payments | [Visit Website](https://play.google.com/) |
+
+### Browser & Proxy Resources
+
+The following resources are useful for AI network configuration, browser profile isolation, static IP selection, chained proxy routing, and network troubleshooting.
+
+#### RoxyBrowser — Antidetect Browser
+
+- Isolated browser profiles for managing multiple accounts
+- Independent proxy configuration for individual profiles
+- Browser fingerprint management
+- Suitable for AI workflows, cross-border e-commerce, and social media management
+
+**Referral Code: `8888888`**
+
+**[Get Started with RoxyBrowser](https://roxybrowser.cn/invite/8888888)**
+
+#### Rola IP — Global Proxy Service
+
+- Static residential proxies, rotating residential proxies, ISP proxies, and datacenter proxies
+- Proxy resources across multiple countries and regions
+- Support for HTTP and SOCKS5 proxy protocols
+- Suitable for AI tools, chained proxy routing, and dedicated network configurations
+
+**Referral Code: `622665GA`**
+
+**[Get Started with Rola IP](https://rola-ip.co/?code=622665GA)**
+
+#### SOCKS5.IO — Free Proxy Trial
+
+- **10 free proxy IPs for testing**
+- **No credit card required**
+- SOCKS5 proxy protocol support
+- Suitable for evaluating proxy connectivity, stability, and network quality before purchasing a paid plan
+
+**Referral Code: `0322EP8A`**
+
+**[Claim Your Free Proxy Trial](https://socks5.io/?code=0322EP8A)**
+
+### Quick Access to Recommended Resources
+
+| Recommended Resource | Key Benefits | Referral Code | Referral Link |
+| --- | --- | --- | --- |
+| **RoxyBrowser** | Browser fingerprint management and profile isolation | `8888888` | **[Get Started](https://roxybrowser.cn/invite/8888888)** |
+| **Rola IP** | Global proxy resources and static residential IPs | `622665GA` | **[Get Started](https://rola-ip.co/?code=622665GA)** |
+| **SOCKS5.IO** | 10 free proxy IPs, no credit card required | `0322EP8A` | **[Claim Free Trial](https://socks5.io/?code=0322EP8A)** |
+
+> Affiliate Disclosure: Some links in this repository are referral or affiliate links. Product features, free trial allowances, and promotional benefits are subject to the terms published by each provider. Choose services based on your actual needs and test network quality before making a purchase.
 
 ---
 
