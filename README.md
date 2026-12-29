@@ -182,18 +182,71 @@ rules:
 
 ---
 
+
 ## 常用资源
 
-| 资源 | 链接 |
-| --- | --- |
-| ChatGPT | [官方网站](https://chatgpt.com/) |
-| Gemini | [官方网站](https://gemini.google.com/) |
-| Claude | [官方网站](https://claude.ai/) |
-| Apple 美区礼品卡 | [官方购买页面](https://www.apple.com/shop/buy-giftcard/giftcard) |
-| Google Play | [官方网站](https://play.google.com/) |
-| Rola IP | [网络代理资源](https://rola-ip.co/?code=622665GA) |
+### AI 工具
 
-Rola IP 推荐码：`622665GA`
+| 资源 | 主要用途 | 官方链接 |
+| --- | --- | --- |
+| ChatGPT | AI 对话、内容创作、编程辅助 | [访问官网](https://chatgpt.com/) |
+| Gemini | AI 对话、多模态理解、Google 生态 | [访问官网](https://gemini.google.com/) |
+| Claude | 长文本处理、编程辅助、文档分析 | [访问官网](https://claude.ai/) |
+
+### 订阅与支付
+
+| 资源 | 主要用途 | 官方链接 |
+| --- | --- | --- |
+| Apple 美区礼品卡 | iOS 端 AI 会员订阅与账户充值 | [官方购买页面](https://www.apple.com/shop/buy-giftcard/giftcard) |
+| Google Play | Android 端应用下载与会员订阅 | [访问官网](https://play.google.com/) |
+
+### 浏览器与网络代理
+
+适用于 AI 网络环境配置、多账号环境隔离、静态 IP 选择、链式代理配置及网络异常排查。
+
+#### RoxyBrowser｜指纹浏览器
+
+- 支持多账号浏览器环境隔离
+- 支持独立代理 IP 配置
+- 支持浏览器指纹管理
+- 适用于 AI 工具、跨境电商及社交媒体运营
+
+**推荐码：`8888888`**
+
+**[注册体验 RoxyBrowser](https://roxybrowser.cn/invite/8888888)**
+
+#### Rola IP｜全球代理 IP 服务
+
+- 提供静态住宅 IP、动态住宅 IP、ISP 代理及机房代理等资源
+- 覆盖多个国家和地区
+- 支持 HTTP、SOCKS5 等代理协议
+- 适用于 AI 工具、链式代理及独立网络环境配置
+
+**推荐码：`622665GA`**
+
+**[注册体验 Rola IP](https://rola-ip.co/?code=622665GA)**
+
+#### SOCKS5.IO｜免费代理试用
+
+- **免费提供 10 条代理 IP 试用**
+- **无需绑定信用卡**
+- 支持 SOCKS5 代理协议
+- 适合在正式购买前测试代理连接及网络质量
+
+**推荐码：`0322EP8A`**
+
+**[领取免费代理试用](https://socks5.io/?code=0322EP8A)**
+
+### 推荐资源快速入口
+
+| 推荐资源 | 核心优势 | 推荐码 | 邀请链接 |
+| --- | --- | --- | --- |
+| **RoxyBrowser** | 指纹管理与环境隔离 | `8888888` | **[注册体验](https://roxybrowser.cn/invite/8888888)** |
+| **Rola IP** | 全球代理 IP 与静态住宅资源 | `622665GA` | **[注册体验](https://rola-ip.co/?code=622665GA)** |
+| **SOCKS5.IO** | 免费试用 10 条代理，无需信用卡 | `0322EP8A` | **[免费领取](https://socks5.io/?code=0322EP8A)** |
+
+> 说明：产品功能、免费试用额度及相关权益以各平台官网实际公布的信息为准。建议根据自身需求选择。
+
 
 ---
 
