@@ -11,6 +11,7 @@ I share practical AI tutorials, account setup guides, subscription payment metho
 | --- | --- | --- |
 | AI Subscriptions | [How to Pay for AI Subscriptions with Chinese Bank Cards on iOS and Android](./guides/ai-subscription-payment.md) | Chinese |
 | Network Configuration | [AI Network Troubleshooting & Static Residential IP Routing Guide](#network-guide) | English |
+| Network | [How to Choose a Static IP: IP Reputation and Network Quality Guide (Chinese)](guides/static-ip-selection-guide.md) |
 
 ---
 
