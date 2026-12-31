@@ -14,6 +14,7 @@ I share practical AI tutorials, account setup guides, subscription payment metho
 | Network Configuration | [How to Choose a Static IP: IP Reputation and Network Quality Guide](./guides/static-ip-selection-guide.md) | Chinese |
 | Account Security | [Google Account Backup Codes: How to Sign In to Gmail After Losing Your Phone](./guides/google-backup-codes.md) | Chinese |
 | Network Configuration | [Shadowrocket Chain Proxy Setup Guide](./guides/shadowrocket-chain-proxy-guide.md) | Chinese |
+| Network Configuration | [Clash Verge Chain Proxy Setup Guide: Static Residential SOCKS5 IP](./guides/clash-verge-chain-proxy-guide.md) | Chinese |
 
 ---
 
