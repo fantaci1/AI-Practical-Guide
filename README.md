@@ -13,9 +13,10 @@
 | --- | --- |
 | 会员订阅 | [ChatGPT、Gemini、Claude 会员充值订阅教程｜国内银行卡支付｜苹果与安卓双端实测](./guides/ai-subscription-payment.md) |
 | 网络环境 | [AI 工具防封与降智排查指南｜链式代理与静态住宅 IP](#network-guide) |
-| 网络环境 | [静态 IP 怎么选？IP 纯净度与网络质量检测指南](guides/static-ip-selection-guide.md) |
-| 谷歌账号 | [Google 账号备用验证码设置教程：手机丢失后如何登录 Gmail](./guides/google-backup-codes.md) | Chinese |
-| 网络配置 | [Shadowrocket（小火箭）链式代理配置教程](./guides/shadowrocket-chain-proxy-guide.md) | 中文 |
+| 网络环境 | [静态 IP 怎么选？IP 纯净度与网络质量检测指南](./guides/static-ip-selection-guide.md) |
+| 谷歌账号 | [Google 账号备用验证码设置教程：手机丢失后如何登录 Gmail](./guides/google-backup-codes.md) |
+| 网络配置 | [Shadowrocket（小火箭）链式代理配置教程](./guides/shadowrocket-chain-proxy-guide.md) |
+| 网络配置 | [Clash Verge 链式代理配置教程｜机场节点 + 静态住宅 IP](./guides/clash-verge-chain-proxy-guide.md) |
 
 ---
 
